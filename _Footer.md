@@ -6,7 +6,7 @@ An accident has occurred. The people were very sorry to hear the news. As a resu
 
 
 ## 2. Details of the amendment and punishment of this law
-This bill is called the Min-Sik law after the dead child and is revised to prevent traffic accidents in the child protection zone.
+This law is called the Min-Sik law after the dead child and is revised to prevent traffic accidents in the child protection zone.
 * When a child dies due to a traffic accident in the school zone, the driver shall be sentenced to life in prison or imprisonment for at least three years.
 * When a child is injured in a traffic accident in a school zone, the driver shall be sentenced to imprisonment for not less than one year and not more than 15 years, or fined not less than 5 million won and not more than 30 million won.
 
