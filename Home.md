@@ -1,12 +1,13 @@
 # Welcome to 'WITHYOU' WIKI PAGE!
 
+![image](https://user-images.githubusercontent.com/65494409/121668032-d6808300-cae5-11eb-8cb9-01ecd0a93035.png)
 Traffic accidents are always going on.
 
 We designed an app that can protect both drivers and pedestrians by preventing traffic accidents.
 
 It is 'WITHYOU'.
 
-![](https://github.com/lxs987/WITHYOU/blob/master/app/withyouLogo.png)
+
 
 
 ## HOW TO PROTECT?
