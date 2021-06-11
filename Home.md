@@ -15,12 +15,11 @@ It is 'WITHYOU'.
 
 'WITHYOU' helps to know each other's existence by giving signals to drivers and pedestrians as they get closer.
 
-![](https://github.com/lxs987/WITHYOU/blob/master/app/sendSignal2Way.PNG)
+![image](https://user-images.githubusercontent.com/65494409/121668378-31b27580-cae6-11eb-87e5-479a3a701bbd.png)
+
 
 There are 2 ways to give a signal.
 
-#1. Ring Alert
+> (1) Ring Alert for Pedestrians
 
-#2. Pointing on Map
-
-#1 is suitable for pedestrians and  #2 is suitable for drivers.
+> (2)Pointing on Map for drivers
